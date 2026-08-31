@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Saksam Giri</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #0f172a, #2563eb);
+            min-height: 100vh;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .card {
+            width: 100%;
+            max-width: 500px;
+            background: rgba(255, 255, 255, 0.12);
+            backdrop-filter: blur(12px);
+            border-radius: 25px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+        }
+
+        .profile-img {
+            width: 180px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 5px solid white;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #dbeafe;
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+
+        .about {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 15px;
+            margin-bottom: 25px;
+            line-height: 1.6;
+        }
+
+        .facebook {
+            display: inline-block;
+            background: #1877f2;
+            color: white;
+            text-decoration: none;
+            padding: 13px 30px;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .facebook:hover {
+            transform: scale(1.05);
+            background: #0d65d9;
+        }
+
+        footer {
+            margin-top: 25px;
+            color: #cbd5e1;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+
+        <!-- Your photo -->
+        <img src="photo.jpg" alt="Saksam Giri" class="profile-img">
+
+        <h1>Saksam Giri</h1>
+
+        <p class="subtitle">
+            Welcome to my personal website
+        </p>
+
+        <div class="about">
+            <h2>About Me</h2>
+            <p>
+                Hello! I'm Saksam Giri.
+                Welcome to my website where I can share
+                my photos, memories and updates.
+            </p>
+        </div>
+
+        <!-- Replace # with your Facebook profile URL -->
+        <a href="#" class="facebook" target="_blank">
+            Facebook
+        </a>
+
+        <footer>
+            © 2026 Saksam Giri
+        </footer>
+
+    </div>
+
+</body>
+</html>
